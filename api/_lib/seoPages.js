@@ -88,7 +88,7 @@ export function renderRoutePage(route, allRoutes = []) {
 
     const faq = [];
     if (price) faq.push([`Сколько стоит билет на автобус ${from} — ${to}?`, `Билеты на автобус ${from} — ${to} стоят ${price}. Точная цена зависит от рейса, перевозчика и выбранного места.`]);
-    if (dur) faq.push([`Сколько ехать от ${from} до ${to}?`, `В среднем в пути около ${dur}.`]);
+    if (dur) faq.push([`Сколько ехать по маршруту ${from} — ${to}?`, `В среднем в пути около ${dur}.`]);
     if (route.departure_times.length) faq.push([`Во сколько отправляются автобусы ${from} — ${to}?`, `Рейсы отправляются, например, в ${route.departure_times.join(', ')}. Актуальное расписание смотрите в поиске.`]);
 
     const related = allRoutes.filter(r => r.slug !== route.slug && (r.from === from || r.to === to || r.from === to || r.to === from)).slice(0, 8);
