@@ -188,7 +188,11 @@
             "destination": "/index.html"
         },
         {
-            "source": "/(?:search|create|preferences|bookings|ride|bus-admin|terms|profile|auth|my-rides|vehicle|driver|user|bus-ticket|bus-booking|my-bus-tickets|my-reviews|admin|payment-result|ticket|ticket-verify|t|ticket-subscribe|ticket-preview)(?:/.*)?",
+            "source": "/:appRoute(search|create|preferences|bookings|ride|bus-admin|terms|profile|auth|my-rides|vehicle|driver|user|bus-ticket|bus-booking|my-bus-tickets|my-reviews|admin|payment-result|ticket|ticket-verify|t|ticket-subscribe|ticket-preview)",
+            "destination": "/index.html"
+        },
+        {
+            "source": "/:appRoute(search|create|preferences|bookings|ride|bus-admin|terms|profile|auth|my-rides|vehicle|driver|user|bus-ticket|bus-booking|my-bus-tickets|my-reviews|admin|payment-result|ticket|ticket-verify|t|ticket-subscribe|ticket-preview)/:rest*",
             "destination": "/index.html"
         }
     ]
