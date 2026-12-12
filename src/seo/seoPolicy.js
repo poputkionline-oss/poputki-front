@@ -8,12 +8,12 @@
 
 export const SITE_ORIGIN = 'https://www.poputki.online';
 export const SITE_NAME = 'POPUTKI.ONLINE';
-export const DEFAULT_TITLE = 'POPUTKI.ONLINE — автобусные рейсы и совместные поездки';
+export const DEFAULT_TITLE = 'Автобусы и попутки в Таджикистане — билеты онлайн';
 export const DEFAULT_DESCRIPTION =
-    'POPUTKI.ONLINE — поиск и бронирование автобусных рейсов и совместных поездок. Выбирайте маршрут, рейс и место онлайн.';
-// Existing production asset (public/logo-itself.png). It is a logo, not a
-// 1200x630 social-preview image — see report (limitations).
-export const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/logo-itself.png`;
+    'Билеты на автобусы и совместные поездки по Таджикистану и Средней Азии: выберите маршрут, рейс и место онлайн. Бронируйте на POPUTKI.ONLINE.';
+// 1200x630 social-preview image (public/og-default.png).
+export const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/og-default.png`;
+export const LOGO_URL = `${SITE_ORIGIN}/logo-itself.png`;
 
 export const ROBOTS_INDEX = 'index,follow';
 export const ROBOTS_NOINDEX_FOLLOW = 'noindex,follow';
@@ -106,7 +106,7 @@ export function buildHomeJsonLd() {
             '@type': 'Organization',
             name: SITE_NAME,
             url: `${SITE_ORIGIN}/`,
-            logo: DEFAULT_OG_IMAGE
+            logo: LOGO_URL
         },
         {
             '@context': 'https://schema.org',

@@ -145,11 +145,10 @@ export default {
                         Автобусные рейсы и совместные поездки
                     </div>
                     <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
-                        Попути —<br class="hidden lg:block"/> 
+                        Автобусы и попутки<br class="hidden lg:block"/> по Таджикистану:
                         <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-orange-500">
-                            дешевле
-                        </span> 
-                        и быстрее
+                            билеты онлайн
+                        </span>
                     </h1>
                     <p class="text-lg text-slate-500 font-medium leading-relaxed max-w-2xl mx-auto lg:mx-0">
                         Экономьте на межгороде. Надежные водители, комфортные автобусы и попутчики в Таджикистане и по всей Средней Азии.
