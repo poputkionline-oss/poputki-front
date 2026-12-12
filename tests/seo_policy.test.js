@@ -59,9 +59,15 @@ describe('Static SEO assets', () => {
         assert.ok(/Sitemap: https:\/\/www\.poputki\.online\/sitemap\.xml/.test(read('../public/robots.txt')));
     });
 
-    it('sitemap lists exactly / and /terms, no lastmod or query', () => {
-        const xml = read('../public/sitemap.xml');
-        assert.deepEqual([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]), ['https://www.poputki.online/', 'https://www.poputki.online/terms']);
+    it('sitemap is served dynamically (no stale static file) and has no lastmod or query', async () => {
+        const v = JSON.parse(read('../vercel.json'));
+        assert.ok(v.rewrites.some(r => r.source === '/sitemap.xml' && r.destination === '/api/sitemap'));
+        const { renderSitemap } = await import('../api/_lib/seoPages.js');
+        const xml = renderSitemap([{ slug: 'dushanbe-khujand' }]);
+        assert.deepEqual([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]), [
+            'https://www.poputki.online/', 'https://www.poputki.online/terms',
+            'https://www.poputki.online/bus', 'https://www.poputki.online/bus/dushanbe-khujand'
+        ]);
         assert.ok(!/lastmod/.test(xml) && !/<loc>[^<]*\?/.test(xml));
     });
 
