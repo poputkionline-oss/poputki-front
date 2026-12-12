@@ -172,6 +172,18 @@
             "destination": "https://poputki-backend-9dv6.onrender.com/r/:code"
         },
         {
+            "source": "/sitemap.xml",
+            "destination": "/api/sitemap"
+        },
+        {
+            "source": "/bus",
+            "destination": "/api/bus"
+        },
+        {
+            "source": "/bus/:slug",
+            "destination": "/api/bus?slug=:slug"
+        },
+        {
             "source": "/",
             "destination": "/index.html"
         },

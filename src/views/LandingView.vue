@@ -545,6 +545,10 @@ export default {
 
     <!-- Simple Footer -->
     <footer class="bg-white border-t border-gray-100 py-8 text-center text-slate-400 text-sm">
+        <nav class="mb-2 space-x-4">
+            <a href="/bus" class="hover:text-slate-600 underline">Автобусные маршруты</a>
+            <a href="/terms" class="hover:text-slate-600 underline">Условия использования</a>
+        </nav>
         <p>&copy; 2026 Poputki.online. Все права защищены.</p>
     </footer>
 
