@@ -8,9 +8,9 @@
 
 export const SITE_ORIGIN = 'https://www.poputki.online';
 export const SITE_NAME = 'POPUTKI.ONLINE';
-export const DEFAULT_TITLE = 'Автобусы и попутки в Таджикистане — билеты онлайн';
+export const DEFAULT_TITLE = 'Автобусы Таджикистан — Россия: билеты онлайн';
 export const DEFAULT_DESCRIPTION =
-    'Билеты на автобусы и совместные поездки по Таджикистану и Средней Азии: выберите маршрут, рейс и место онлайн. Бронируйте на POPUTKI.ONLINE.';
+    'Автобусы из Таджикистана в Россию и обратно: расписание, цены и онлайн-бронирование мест. Выберите рейс на POPUTKI.ONLINE.';
 // 1200x630 social-preview image (public/og-default.png).
 export const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/og-default.png`;
 export const LOGO_URL = `${SITE_ORIGIN}/logo-itself.png`;
